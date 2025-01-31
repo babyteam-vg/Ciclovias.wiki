@@ -1,5 +1,5 @@
 # 📊 Quality Measures
-Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the [quality measure](#-quality-measures) ​​of the route that the player is tracing to get to the destination point according to its cell type. Each [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) has its own [safety](#-safety), [charm](#-charm) and [flow](#-flow) requirements that the player must meet when designing the bike lane route in order to complete it.
+Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the quality measures ​​of the route that the player is tracing to get to the destination point according to its cell type. Each [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) has its own [safety](#-safety), [charm](#-charm) and [flow](#-flow) requirements that the player must meet when designing the bike lane route in order to complete it.
 
 ## 🔵 Safety
 Represents how safe a route is for a cyclist to travel. Every route starts as secure but can become unsafe depending on the conditions of the task and the route constructed by the player.
@@ -21,7 +21,7 @@ According to the study [Design Aspects of Scoring Systems in Game](https://www.s
 > **Perceptibility** indicates the level of awareness players have of their scores. **Controllability** refers to the degree of control given to players over the scores they receive. Finally, the **relationship with achievement** refers to the importance of the score to the players.
 
 ## 👁️ Perceptibility
-The current [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) in development is shown in the UI for the player to see, indicating the level of [safety](#-safety), [charm](#-charm) and [flow](#-flow) and their progress. The score visibility is crucial for the player to know  if he is **getting closer to complete** the task than he was before.
+The current [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) in development is shown in the UI for the player to see, indicating the level of [safety](#-safety), [charm](#-charm) and [flow](#-flow) and their progress. The score visibility is crucial for the player to know  if he is **closer to complete the task** than he was before.
 <details>
   <summary>🖼️ Concept Art</summary>
   
