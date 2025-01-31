@@ -20,7 +20,7 @@ The route's `length` is not a direct factor influencing route flow, but naturall
 According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
 > **Perceptibility** indicates the level of awareness players have of their scores. **Controllability** refers to the degree of control given to players over the scores they receive. Finally, the **relationship with achievement** refers to the importance of the score to the players.
 
-### Perceptibility
+## 👁️ Perceptibility
 The current [task](https://github.com/babyteam-vg/Ciclovias/wiki/Tasks) in development is shown in the UI for the player to see, indicating the level of [safety](#%EF%B8%8F-safety), [charm](#%EF%B8%8F-charm) and [flow](#-flow) and their progress. The score visibility is crucial for the player to know  if he is **getting closer to complete** the task than he was before.
 <details>
   <summary>🖼️ Concept Art</summary>
@@ -29,10 +29,10 @@ The current [task](https://github.com/babyteam-vg/Ciclovias/wiki/Tasks) in devel
   
 </details>
 
-### Controllability
+## 🕹️ Controllability
 The current value of a [quality measure](#-quality-measures) on a [task](https://github.com/babyteam-vg/Ciclovias/wiki/Tasks) is only updated when a new portion of the bike lane is built by the player, receiving **instant feedback** on the consequences of taking the bike lane down the chosen path.
 
-### Relationship w/Achievement
+## 🏅 Relationship w/Achievement
 Despite being 
 
 # 👾 Código
