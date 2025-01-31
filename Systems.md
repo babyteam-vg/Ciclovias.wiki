@@ -16,10 +16,10 @@
 | `Green` | | ➕ | | `🟩00ff00` | `1.0` |
 | `Repulsive` | | ➖ | | `🟪800080` | `1.0` |
 | `Attraction` | | ➕➕ | ➖ | `🟦0000ff` | `1.0` |
-| `Stop`* | ➕ | | ➖➖ | | |
+| `Stop` | ➕ | | ➖➖ | `🟪ff007f` | `1.0` |
 | `Darkness` | ➖ | | ➖ | | `0.5` |
 
-*When a bike lane enters a `🟨traffic` cell from another type of cell.
+## 👾 Code
 
 # 🚲 Bike Lanes
 ## 👾 Code
