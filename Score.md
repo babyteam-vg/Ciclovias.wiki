@@ -20,7 +20,7 @@ The route's `length` is not a direct factor influencing route flow, but naturall
 - A crowded `🟦Attraction` can disrupt the flow of a route.
 - `🟪Stop` points are the main source of reduced flow, commonly placed before any intersection.
 - `Darkness` will make cyclists go slower to avoid accidents.
-- Flow will drop whenever the route deviates from the path that is bringing the cyclist closer to the destination point.
+- Flow will increase whenever the route is approaching the destination point, and will drop whenever the route deviates from the path that is bringing the cyclist closer to the destination point.
 
 # 💯 Scoring System
 According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
