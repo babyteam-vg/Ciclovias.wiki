@@ -22,6 +22,8 @@
 | **University🏫** | Rector |  |  |
 
 ### 🗽 Attractions
+- Obelisco
+- 
 
 # 👤 Characters
 |  | Compound(s) | Task(s) | Art |
