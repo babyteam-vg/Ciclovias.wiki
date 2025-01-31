@@ -1,10 +1,8 @@
 # ⭕ Graph
-## 🔎 Pathfinding
-### Tasks System
+### 🔎 Pathfinding
 
 # 🧱 Gril
-## ◾ Cells
-### `Content`
+### ◾ Cells
 | | 🔵 Safety | 🟢 Charm | 🔴 Flow | Color | Alfa |
 |-|-|-|-|-|-|
 | `Sidewalk` | | | | `⬜ffffff` | `1.0` |
@@ -23,7 +21,7 @@
 
 # 🚲 Bike Lanes
 ## 👾 Code
-### `LaneConstructor` and `LaneDestructor`
+### `LaneConstructor` & `LaneDestructor`
 They are sister classes, twins even, as they both manage how the player manipulates the bike lanes, either by building or destroying them.
 
 #### Events
@@ -33,6 +31,4 @@ They are sister classes, twins even, as they both manage how the player manipula
   - **`OnLaneFinished`:** Whenever the player has stopped building or destroying the bike lane by releasing the corresponding mouse button via `ConfirmConstruction` or `StopDestroying`.
 
 - **Suscriptions**
-  - **`OnRightClickDown`:** 
-  - **`OnRightClickHold`:** 
-  - **`OnRightClickUp`:** 
+  - **`OnRightClickDown`**, **`OnRightClickHold`** and **`OnRightClickUp`**
