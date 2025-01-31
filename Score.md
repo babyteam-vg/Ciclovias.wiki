@@ -3,23 +3,23 @@ Cicloways' score system is strongly built upon the grid nature of the city, wher
 
 ## 🔵 Safety
 Represents how safe a route is for a cyclist to travel. Every route starts as secure but can become unsafe depending on the conditions of the task and the route constructed by the player.
-- Passing through `🟨traffic` areas reduces safety, which occurs when crossing streets or entrances to venues.
-- `🟥dangerous` areas also reduce the level of safety as they pose a risk to cyclists.
-- `stop` points will increase the amount of safety.
-- Too much `darkness` impacts negatively the safety of the route.
+- Passing through `🟨Traffic` areas reduces safety, which occurs when crossing streets or entrances to venues.
+- `🟥Dangerous` areas also reduce the level of safety as they pose a risk to cyclists.
+- `Stop` points will increase the amount of safety.
+- Too much `Darkness` impacts negatively the safety of the route.
 
 ## 🟢 Charm
 The only quality measure that the player cares about actively increasing, and he will usually need to evaluate whether increasing the route's charm is worth losing a few points in [safety](#-safety) and [flow](#-flow).
-- `🟩green` areas are the most common way to increase the charm of the route.
-- `🟪repulsive` zones negatively affect the charm of the routes as they force cyclists to go through nasty places.
-- An `🟦attraction` will improve the charm of any route.
+- `🟩Green` areas are the most common way to increase the charm of the route.
+- `🟪Repulsive` zones negatively affect the charm of the routes as they force cyclists to go through nasty places.
+- An `🟦Attraction` will improve the charm of any route.
 
 
 ## 🔴 Flow
 The route's `length` is not a direct factor influencing route flow, but naturally a long route causes cyclists to pass through more intersections.
-- A crowded `🟦attraction` can disrupt the flow of a route.
-- `stop` points are the main source of reduced flow, commonly placed before any intersection.
-- `darkness` will cyclists go slower to avoid accidents.
+- A crowded `🟦Attraction` can disrupt the flow of a route.
+- `Stop` points are the main source of reduced flow, commonly placed before any intersection.
+- `Darkness` will cyclists go slower to avoid accidents.
 
 # 💯 Scoring System
 According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
