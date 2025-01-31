@@ -22,7 +22,7 @@
 | **University🏫** | Rector |  |  |
 
 ### 🗽 Attractions
-- Obelisco
+- Obelisk
 - 
 
 # 👤 Characters
