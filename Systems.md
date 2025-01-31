@@ -16,3 +16,19 @@
 | `Darkness` | ➖ | | ➖ | | `0.5` |
 
 *When a bike lane enters a `🟨traffic` cell from another type of cell.
+
+# 🚲 Bike Lanes
+## 👾 Code
+### `LaneConstructor` and `LaneDestructor`
+They are sister classes, twins even, as they both manage how the player manipulates the bike lanes, either by building or destroying them.
+
+#### Events
+- **Publish**
+  - **`OnLaneBuilt`:** Whenever the player adds a new node to the graph and its connections via `AddNodeAndConnections`.
+  - **`OnLaneDestroyed`:** Whenever a node is disconnected from the graph and removed from the structure via `ContinueDestroying`.
+  - **`OnLaneFinished`:** Whenever the player has stopped building or destroying the bike lane by releasing the corresponding mouse button via `ConfirmConstruction` or `StopDestroying`.
+
+- **Suscriptions**
+  - **`OnRightClickDown`:** 
+  - **`OnRightClickHold`:** 
+  - **`OnRightClickUp`:** 
