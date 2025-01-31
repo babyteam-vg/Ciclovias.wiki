@@ -5,7 +5,7 @@ Cicloways' score system is strongly built upon the grid nature of the city, wher
 Represents how safe a route is for a cyclist to travel. Every route starts as secure but can become unsafe depending on the conditions of the task and the route constructed by the player.
 - Passing through `🟨Traffic` areas reduces safety, which occurs when crossing streets or entrances to venues.
 - `🟥Dangerous` areas also reduce the level of safety as they pose a risk to cyclists.
-- `Stop` points will increase the amount of safety.
+- `🟪Stop` points will increase the amount of safety, as long as the bike lane continues along a route where said point makes sense.
 - Too much `Darkness` impacts negatively the safety of the route.
 
 ## 🟢 Charm
@@ -18,8 +18,9 @@ The only quality measure that the player cares about actively increasing, and he
 ## 🔴 Flow
 The route's `length` is not a direct factor influencing route flow, but naturally a long route causes cyclists to pass through more intersections.
 - A crowded `🟦Attraction` can disrupt the flow of a route.
-- `Stop` points are the main source of reduced flow, commonly placed before any intersection.
-- `Darkness` will cyclists go slower to avoid accidents.
+- `🟪Stop` points are the main source of reduced flow, commonly placed before any intersection.
+- `Darkness` will make cyclists go slower to avoid accidents.
+- Flow will drop whenever the route deviates from the path that is bringing the cyclist closer to the destination point.
 
 # 💯 Scoring System
 According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
