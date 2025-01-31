@@ -1,14 +1,16 @@
-La ciudad utiliza un sistema de grilla con [celdas](#-celdas) para identificar las características de cada 
+# 🧱 Gril
+## ◾ Cells
+### `Content`
+| Type            | 🔵 Safety  | 🟢 Charm | 🔴 Flow  | Color      | Alfa  |
+|-----------------|------------|-----------|----------|------------|-------|
+| `Sidewalk`      |            |           |          | `⬜ffffff` | `1.0` |
+| `Traffic3`      | ➖➖➖    |           |          | `🟧ffa500` | `1.0` |
+| `Traffic2`      | ➖➖      |           |          | `🟨ffff00` | `1.0` |
+| `Traffic1`      | ➖         |           |          | `🟩00ffff` | `1.0` |
+| `Dangerous`     | ➖         |           |          | `🟥ff0000` | `1.0` |
+| `Green`         |            | ➕        |          | `🟩00ff00` | `1.0` |
+| `Repulsive`     |            | ➖        |          | `🟪800080` | `1.0` |
+| `Attraction`    |            | ➕➕     |          | `🟦0000ff` | `1.0` |
+| `Obscure`       | ➖         |           |          |            | `0.5` |
 
-### 🧱 Celdas
-#### `Content`
-|              | _Safety_ | _Charm_ | _Flow_ | Color |
-|--------------|--------|-------|------|-----------|
-| `Sidewalk`   |        |       |      | `⚪ffffff` |
-| `Traffic3`   | ➖    |       |      | `🟠ffa500` |
-| `Traffic2`   | ➖    |       |      | `🟡ffff00` |
-| `Traffic1`   | ➖    |       |      | `🟢00ffff` |
-| `Dangerous`  | ➖    |       |      | `🟥ff0000` |
-| `Green`      |        |       |      | `🟩00ff00` |
-| `Repulsive`  |        |       |      | `🟪800080` |
-| `Attraction` |        |       |      | `🟦0000ff` |
+### Properties
