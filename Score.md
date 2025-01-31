@@ -1,5 +1,5 @@
 ## 📐 Quality Measures
-Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the [quality measure](#-quality-measures) ​​of the route that the player is tracing to get to the destination point according to its cell type.
+Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the [quality measure](#-quality-measures) ​​of the route that the player is tracing to get to the destination point according to its cell type. Each [task](https://github.com/babyteam-vg/Ciclovias/wiki/Tasks) has its own [safety](#%EF%B8%8F-safety), [charm](#%EF%B8%8F-charm) and [flow](#-flow) requirements that the player must meet when designing the bike lane route in order to complete it.
 
 ### 🛡️ Safety
 Represents how safe a route is for a cyclist to travel. Every route starts as secure but can become unsafe depending on the conditions of the task and the route constructed by the player.
@@ -13,8 +13,26 @@ The only quality measure that the player cares about actively increasing, and he
 - An `attraction` will improve the charm of any route.
 
 ### 💯 Flow
-Route `length` is not a direct factor influencing route flow, but naturally a long route causes cyclists to pass through more intersections.
+The route's `length` is not a direct factor influencing route flow, but naturally a long route causes cyclists to pass through more intersections.
 - `🟨traffic` is the main source of reduced flow, since cyclists must look carefully at both sides before crossing.
 
 ## Scoring System
+According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
 > **Perceptibility** indicates the level of awareness players have of their scores. **Controllability** refers to the degree of control given to players over the scores they receive. Finally, the **relationship with achievement** refers to the importance of the score to the players.
+
+### Perceptibility
+The current [task](https://github.com/babyteam-vg/Ciclovias/wiki/Tasks) in development is shown in the UI for the player to see, indicating the level of [safety](#%EF%B8%8F-safety), [charm](#%EF%B8%8F-charm) and [flow](#-flow) and their progress. The score visibility is crucial for the player to know  if he is **getting closer to complete** the task than he was before.
+<details>
+  <summary>🖼️ Concept Art</summary>
+  
+  _Upload image here..._
+  
+</details>
+
+### Controllability
+The current value of a [quality measure](#-quality-measures) on a [task](https://github.com/babyteam-vg/Ciclovias/wiki/Tasks) is only updated when a new portion of the bike lane is built by the player, receiving **instant feedback** on the consequences of taking the bike lane down the chosen path.
+
+### Relationship w/Achievement
+Despite being 
+
+## 👾 Código
