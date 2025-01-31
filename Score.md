@@ -33,6 +33,6 @@ The current [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks
 The current value of a [quality measure](#-quality-measures) on a [task](https://github.com/babyteam-vg/Ciclovias/wiki/Tasks) is only updated when a new portion of the bike lane is built by the player, receiving **instant feedback** on the consequences of taking the bike lane down the chosen path.
 
 ## 🥇 Relationship w/Achievement
-Despite being 
+Cicloways is not an optimization game, reaching the [safety](#-safety), [charm](#-charm) and [flow](#-flow) minimum values is where the grind ends for the player, with no extra reward for surpassing them. However, [tasks' flavors](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#flavors) offer a way to complete tasks beyond their initial objectives.
 
-# 👾 Código
+# 👾 Code
