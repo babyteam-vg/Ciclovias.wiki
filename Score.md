@@ -14,6 +14,14 @@ The only quality measure that the player **cares about actively increasing**, an
 - `🟪Repulsive` zones negatively affect the charm of the routes as they force cyclists to go through nasty places.
 - An `🟦Attraction` will improve the charm of any route.
 
+## 👾 Code
+### `CellScoresCalculator`
+It is responsible for calculating the [safety](#-safety), [charm](#-charm) and [flow](#-flow) values of a single cell or full length path.
+- **`CalculateSafety`** and **`CalculatePathSafety`**
+- **`CalculateCharm`** and **`CalculatePathCharm`**
+- **`CalculateFlow`** and **`CalculatePathFlow`***
+
+*Returns a percentage value, rather than an absolute amount.
 
 ## 🔴 Flow
 Unlike the other two, the route flowness is a percentage metric, since every cell counts on its calculation.
@@ -40,5 +48,3 @@ The current value of a [quality measure](#-quality-measures) on a [task](https:/
 
 ## 🥇 Relationship w/Achievement
 Cicloways is not an optimization game, reaching the [safety](#-safety), [charm](#-charm) and [flow](#-flow) minimum values is where the grind ends for the player, with no extra reward for surpassing them. However, [tasks' flavors](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#flavors) offer a way to complete tasks beyond their initial objectives.
-
-# 👾 Code
