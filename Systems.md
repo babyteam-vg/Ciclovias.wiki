@@ -1,7 +1,7 @@
 # 🧱 Gril
 ## ◾ Cells
 ### `Content`
-| Type | 🔵 Safety | 🟢 Charm | 🔴 Flow | Color | Alfa |
+| | 🔵 Safety | 🟢 Charm | 🔴 Flow | Color | Alfa |
 |-|-|-|-|-|-|
 | `Sidewalk` | | | | `⬜ffffff` | `1.0` |
 | `Stret` | | | | `⬛000000` | `1.0` |
