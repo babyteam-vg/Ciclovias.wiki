@@ -11,6 +11,7 @@
 | `Green`         |            | ➕        |          | `🟩00ff00` | `1.0` |
 | `Repulsive`     |            | ➖        |          | `🟪800080` | `1.0` |
 | `Attraction`    |            | ➕➕     |          | `🟦0000ff` | `1.0` |
-| `Obscure`       | ➖         |           |          |            | `0.5` |
+| `Stop`          |            |           | ➖       | `Traffic<i>` | `0.5` |
+| `Darkness`      | ➖         |           |          |            | `0.5` |
 
 ### Properties
