@@ -2,21 +2,21 @@
 Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the quality measures ​​of the route that the player is tracing to get to the destination point according to the [cell content](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content). Each [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) has its own [safety](#-safety), [charm](#-charm) and [flow](#-flow) requirements that the player must meet when designing the bike lane route in order to complete it.
 
 ## 🔵 Safety
-Represents how safe a route is for a cyclist to travel. Every route starts as secure but can become unsafe depending on the conditions of the task and the route constructed by the player.
+Represents how safe a route is for a cyclist to travel. **Every route starts as secure**, but can become unsafe depending on the conditions of the task and the route constructed by the player.
 - Passing through `🟨Traffic` areas reduces safety, which occurs when crossing streets or entrances to venues.
 - `🟥Dangerous` areas also reduce the level of safety as they pose a risk to cyclists.
 - `🟪Stop` points will increase the amount of safety, as long as the bike lane continues along a route where said point makes sense.
 - Too much `Darkness` impacts negatively the safety of the route.
 
 ## 🟢 Charm
-The only quality measure that the player cares about actively increasing, and he will usually need to evaluate whether increasing the route's charm is worth losing a few points in [safety](#-safety) and [flow](#-flow).
+The only quality measure that the player **cares about actively increasing**, and he will usually need to evaluate whether increasing the route's charm is worth losing a few points in [safety](#-safety) and [flow](#-flow).
 - `🟩Green` areas are the most common way to increase the charm of the route.
 - `🟪Repulsive` zones negatively affect the charm of the routes as they force cyclists to go through nasty places.
 - An `🟦Attraction` will improve the charm of any route.
 
 
 ## 🔴 Flow
-The route's `length` is not a direct factor influencing route flow, but naturally a long route causes cyclists to pass through more intersections.
+Unlike the other two, the route flowness is a percentage metric, since every cell counts on its calculation.
 - A crowded `🟦Attraction` can disrupt the flow of a route.
 - `🟪Stop` points are the main source of reduced flow, commonly placed before any intersection.
 - `Darkness` will make cyclists go slower to avoid accidents.
