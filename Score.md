@@ -34,7 +34,7 @@ It is responsible for calculating the [safety](#-safety), [charm](#-charm) and [
 According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
 > **Perceptibility** indicates the level of awareness players have of their scores. **Controllability** refers to the degree of control given to players over the scores they receive. Finally, the **relationship with achievement** refers to the importance of the score to the players.
 
-## 👁️ Perceptibility
+### 👁️ Perceptibility
 The current [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) in development is shown in the UI for the player to see, indicating the level of [safety](#-safety), [charm](#-charm) and [flow](#-flow) and their progress. The score visibility is crucial for the player to know  if he is **closer to complete the task** than he was before.
 <details>
   <summary>🖼️ Concept Art</summary>
@@ -43,8 +43,8 @@ The current [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks
   
 </details>
 
-## 🕹️ Controllability
+### 🕹️ Controllability
 The current value of a [quality measure](#-quality-measures) on a [task](https://github.com/babyteam-vg/Ciclovias/wiki/Tasks) is only updated when a new portion of the bike lane is built by the player, receiving **instant feedback** on the consequences of taking the bike lane down the chosen path.
 
-## 🥇 Relationship w/Achievement
+### 🥇 Relationship w/Achievement
 Cicloways is not an optimization game, reaching the [safety](#-safety), [charm](#-charm) and [flow](#-flow) minimum values is where the grind ends for the player, with no extra reward for surpassing them. However, [tasks' flavors](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#flavors) offer a way to complete tasks beyond their initial objectives.
