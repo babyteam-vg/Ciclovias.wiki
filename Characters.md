@@ -1,1 +1,0 @@
-👷 _We are working for you..._
