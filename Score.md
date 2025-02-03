@@ -1,5 +1,5 @@
 # 📊 Quality Measures
-Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the quality measures ​​of the route that the player is tracing to get to the destination point according to the [cell content](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content). Each [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) has its own [safety](#-safety), [charm](#-charm) and [flow](#-flow) requirements that the player must meet **as a percentage of the total route** when designing the bike lane in order to complete it.
+Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the quality measures ​​of the route that the player is tracing to get to the destination point according to the [cell content](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content). Each [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) has its own [safety](#-safety), [charm](#-charm) and [flow](#-flow) requirements that the player must meet when designing the bike lane route in order to complete it.
 
 ### 🔵 Safety
 Represents how safe a route is for a cyclist to travel. **Every route starts as secure**, but can become unsafe depending on the conditions of the task and the route constructed by the player.
