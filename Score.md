@@ -15,7 +15,7 @@ The only quality measure that the player **cares about actively increasing**, an
 - An `🟦Attraction` will improve the charm of any route.
 
 ### 🔴 Flow
-Unlike the other two, the route flowness is a percentage metric, since every cell counts on its calculation, and it's increase is rather passive. 
+Unlike the other two, the route flowness is a percentage metric, since every cell counts on its calculation, and its increase is rather passive. 
 - A crowded `🟦Attraction` can disrupt the flow of a route.
 - `🟪Stop` points are the main source of reduced flow, commonly placed before any intersection.
 - `Darkness` will make cyclists go slower to avoid accidents.
