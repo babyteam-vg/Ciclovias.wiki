@@ -30,6 +30,8 @@ It is responsible for calculating the [safety](#-safety), [charm](#-charm) and [
 
 *Returns a percentage value, rather than an absolute amount.
 
+Every cell of a route adds or reduces the `total` of the [quality measure](#-quality-measures) according to the [cells documentation](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#-cells), but it's clamped so that the player does not find himself in irrecoverable situations.
+
 # 💯 Scoring System
 According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
 > **Perceptibility** indicates the level of awareness players have of their scores. **Controllability** refers to the degree of control given to players over the scores they receive. Finally, the **relationship with achievement** refers to the importance of the score to the players.
