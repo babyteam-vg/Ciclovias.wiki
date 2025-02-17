@@ -3,11 +3,11 @@
 |  | Buildable | Traffic | Cell Width |
 |--|--|--|--|
 | **Alley** | ❌ | `🟩Traffic1` | `1` |
-| **One Way Street** | ✔️ | `🟩Traffic1` | `2` |
-| **Two Way Street** | ✔️ | `🟨Traffic2` | `4` |
-| **Bridge** | ✔️ | `🟨Traffic2` | `4`, `8` |
-| **Avenue** | ✔️ | `🟧Traffic3` | `8` |
-| **Tunnel** | ❌ | `🟧Traffic3` | `8` |
+| **One Way Street** | ✔️ | `🟩Traffic1` | `1` |
+| **Two Way Street** | ✔️ | `🟨Traffic2` | `2` |
+| **Bridge** | ✔️ | `🟨Traffic2` | `2`, `4` |
+| **Avenue** | ✔️ | `🟧Traffic3` | `4` |
+| **Tunnel** | ❌ | `🟧Traffic3` | `4` |
 
 ### 🏢 Compounds
 |  | Character | Entrance's Traffic | Entrance's Cell Width |
@@ -15,7 +15,7 @@
 | **Church⛪** | Bishop |  |  |
 | **Hospital🏥** | Hospital Director |  |  |
 | **Municipality🏛️** | Mayor |  |  |
-| **Parking Lot** |  | `🟧Traffic3` | `4` |
+| **Parking Lot** |  | `🟧Traffic3` | `2` |
 | **Pizzerias🍕** | Mama Gio |  |  |
 | **Post Office🏤** | Postmaster |  |  |
 | **Stadium🏟️** | Football's Club President |  |  |
