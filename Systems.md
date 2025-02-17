@@ -1,7 +1,7 @@
 # ⭕ Graph
 ### 🔎 Pathfinding
 
-# 🧱 Gril
+# 🧱 Grid
 ### ◾ Cells
 |  | Buildable | 🔵 Safety | 🟢 Charm | 🔴 Flow* | Color | Alfa |
 |--|--|--|--|--|--|--|
