@@ -1,37 +1,36 @@
 # 🏙️ Elements
 ### 🛣️ Roads
-|  | Buildable | Traffic | Cell Width |
-|--|--|--|--|
-| **Alley** | ❌ | `🟩Traffic1` | `1` |
-| **One Way Street** | ✔️ | `🟩Traffic1` | `1` |
-| **Two Way Street** | ✔️ | `🟨Traffic2` | `2` |
-| **Bridge** | ✔️ | `🟧Traffic3` | `2`, `4` |
-| **Avenue** | ✔️ | `🟧Traffic3` | `4` |
-| **Tunnel** | ❌ | `🟧Traffic3` | `4` |
+- Alley
+- One Way Street
+- Two Way Street
+- Bridge
+- Avenue
+- Tunnel
 
 ### 🏢 Compounds
-|  | Character | Entrance's Traffic | Entrance's Cell Width |
+|  | Character | Entrance | Width |
 |--|--|--|--|
 | **Bike Store🚲** |  |  |  |
-| **Bus Station🚏** |  | `🟧Traffic3` | `2` |
-| **Cathedral🕌** | Bishop | `🟨Traffic2` | `1` |
-| **Church⛪** | Bishop | `🟦Traffic1` | `1` |
-| **Hospital🏥** | Hospital Director | `🟧Traffic3` | `4` |
+| **Bus Station🚏** |  | `🟧Traffic` | `2` |
+| **Church⛪** | Bishop | `🟦Crossing` | `1` |
+| **Hospital🏥** | Hospital Director | `🟧Traffic` | `4` |
+| **Mall🏬** |  | `🟧Traffic` | `2` |
 | **Municipality🏛️** | Mayor |  |  |
-| **Parking Lot🚘** |  | `🟧Traffic3` | `2` |
+| **Parking Lot🚘** |  | `🟧Traffic` | `2` |
 | **Pizzeria🍕** | Mama Gio |  |  |
-| **Post Office🏤** | Postmaster | `🟦Traffic1` | `1` |
-| **Stadium🏟️** | Football's Club President | `🟧Traffic3` | `4` |
-| **University🏫** | Rector | `🟨Traffic2` | `2` |
+| **Post Office🏤** | Postmaster | `🟦Crossing` | `1` |
+| **Stadium🏟️** | Football's Club President | `🟧Traffic` | `4` |
+| **University🏫** | Rector | `🟧Traffic` | `2` |
 
 ### 🌳 Green Areas
 - Park🛝
-- Square
 - River🌊
+- Square
 
 ### 🗽 Attractions
-- Obelisk
 - Cannon
+- Cathedral
+- Obelisk
 
 # 👤 Characters
 |  | Compound(s) | Task(s) | Art |
