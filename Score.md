@@ -16,9 +16,9 @@ Unlike the [safety](#-safety), charm is only affected by a few type of cells, bu
 
 ### 🔴 Flow
 The route flowness is a percentage metric ever changing, not because every cell influences it, but because it is recalculated every step in the bike lane from start to end.
+- `🟦Crossing` points are the main source of reduced flow, commonly placed before some intersections.
 - Flow will increase whenever the route is approaching the destination point, and will drop whenever the route deviates from the path that is bringing the cyclist closer to the destination point.
 - A crowded `🟦Attraction` can disrupt the flow of a route.
-- `🟦Crossing` points are the main source of reduced flow, commonly placed before some intersections.
 
 ## 👾 Code
 ### `CellScoresCalculator`
