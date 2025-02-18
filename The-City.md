@@ -7,30 +7,26 @@
 - Avenue
 - Tunnel
 
-### 🏢 Compounds
-|  | Character | Entrance | Width |
-|--|--|--|--|
-| **Bike Store🚲** |  |  |  |
-| **Bus Station🚏** |  | `🟧Traffic` | `2` |
-| **Church⛪** | Bishop | `🟦Crossing` | `1` |
-| **Hospital🏥** | Hospital Director | `🟧Traffic` | `4` |
-| **Mall🏬** |  | `🟧Traffic` | `2` |
-| **Municipality🏛️** | Mayor |  |  |
-| **Parking Lot🚘** |  | `🟧Traffic` | `2` |
-| **Pizzeria🍕** | Mama Gio |  |  |
-| **Post Office🏤** | Postmaster | `🟦Crossing` | `1` |
-| **Stadium🏟️** | Football's Club President | `🟧Traffic` | `4` |
-| **University🏫** | Rector | `🟧Traffic` | `2` |
-
-### 🌳 Green Areas
-- Park🛝
-- River🌊
-- Square
-
-### 🗽 Attractions
-- Cannon
-- Cathedral
-- Obelisk
+### 🏢 Elements
+|  | **Character** | **Border** | **Entrance** | **Width** |
+|--|--|--|--|--|
+| **Amusement Park🎢** |  | `🟦Attraction` |  |  |
+| **Bike Store🚲** |  |  |  |  |
+| **Bus Station🚏** |  |  | `🟧Traffic` | `2` |
+| **Church⛪** | Bishop |  | `🟦Crossing` | `1` |
+| **Golf Course⛳** |  | `🟩Green` | `🟦Crossing` | `1` |
+| **Hospital🏥** | Hospital Director |  | `🟧Traffic` | `4` |
+| **Mall🏬** |  |  | `🟧Traffic` | `2` |
+| **Municipality🏛️** | Mayor |  |  |  |
+| **Obelisk♟️** |  | `🟦Attraction` |  |  |
+| **Park🌳** |  | `🟩Green` |  |  |
+| **Parking Lot🚘** |  |  | `🟧Traffic` | `2` |
+| **Pizzeria🍕** | Mama Gio |  |  |  |
+| **Post Office🏤** | Postmaster |  | `🟦Crossing` | `1` |
+| **River🌊** |  | `🟩Green` |  |  |
+| **Square🛝** |  | `🟩Green` |  |  |
+| **Stadium🏟️** | Football's Club President |  | `🟧Traffic` | `4` |
+| **University🏫** | Rector |  | `🟧Traffic` | `2` |
 
 # 👤 Characters
 |  | Compound(s) | Task(s) | Art |
