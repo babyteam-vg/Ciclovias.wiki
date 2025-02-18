@@ -23,6 +23,8 @@ The route flowness is a percentage metric ever changing, not because every cell 
 ## 👾 Code
 ### `CellScoresCalculator`
 It is responsible for calculating the [safety](#-safety), [charm](#-charm) and [flow](#-flow) values of a single cell or full length path according to the [content of the cell](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content).
+
+#### Methods
 - **`CalculateSafety`** and **`CalculatePathSafety`**
 - **`CalculateCharm`** and **`CalculatePathCharm`**
 - **`CalculateFlow`** and **`CalculatePathFlow`***
