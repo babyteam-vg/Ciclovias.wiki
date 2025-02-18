@@ -12,11 +12,11 @@
 ### 🏢 Compounds
 |  | **Character** | **Border** | **Entrance** | **Width** |
 |--|--|--|--|--|
-| **Amusement Park🎢** |  | `🟦Attraction` |  |  |
+| **Amusement Park🎢** |  | `🟦Attraction` | `🟧Traffic` | `2` |
 | **Bike Store🚲** |  |  |  |  |
 | **Bus Station🚏** |  |  | `🟧Traffic` | `2` |
-| **Church⛪** | Bishop |  | `🟦Crossing` | `1` |
-| **Golf Course⛳** |  | `🟩Green` | `🟦Crossing` | `1` |
+| **Church⛪** | Bishop |  | `🟧Traffic` | `1` |
+| **Golf Course⛳** |  | `🟩Green` | `🟧Traffic` | `2` |
 | **Hospital🏥** | Hospital Director |  | `🟧Traffic` | `4` |
 | **Mall🏬** |  |  | `🟧Traffic` | `2` |
 | **Municipality🏛️** | Mayor |  |  |  |
@@ -24,7 +24,7 @@
 | **Park🌳** |  | `🟩Green` |  |  |
 | **Parking Lot🚘** |  |  | `🟧Traffic` | `2` |
 | **Pizzeria🍕** | Mama Gio |  |  |  |
-| **Post Office🏤** | Postmaster |  | `🟦Crossing` | `1` |
+| **Post Office🏤** | Postmaster |  | `🟧Traffic` | `1` |
 | **River🌊** |  | `🟩Green` |  |  |
 | **Square🛝** |  | `🟩Green` |  |  |
 | **Stadium🏟️** | Football's Club President |  | `🟧Traffic` | `4` |
