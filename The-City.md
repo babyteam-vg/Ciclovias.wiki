@@ -1,13 +1,15 @@
 # 🏙️ Elements
 ### 🛣️ Roads
-- Alley
-- One Way Street
-- Two Way Street
-- Bridge
-- Avenue
-- Tunnel
+|  | **Buildable** | **Width** |
+|--|--|--|
+| **Alley** | ✖️ | `1` |
+| **Avenue** | ✔️ | `4` |
+| **Bridge** | ✔️ | `2`, ``4 |
+| **One Way Street** | ✔️ | `1` |
+| **Tunnel** | ✖️ | `4` |
+| **Two Way Street** | ✔️ | `2` |
 
-### 🏢 Elements
+### 🏢 Compounds
 |  | **Character** | **Border** | **Entrance** | **Width** |
 |--|--|--|--|--|
 | **Amusement Park🎢** |  | `🟦Attraction` |  |  |
