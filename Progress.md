@@ -24,9 +24,10 @@ Atomic class of the tasks. Keeps track of its `state`, used material and the cur
 |-----|-----|-----|
 | `0` | Locked |  |
 | `1` | Unlocked | Unlocked as reward for completing another task |
-| `2` | Available | Accepted in the `TaskReceiver` menu |
+| `2` | Accepted | Accepted in the `TaskReceiver` menu |
 | `3` | Active | Started a bike line from the starting compound |
 | `4` | Completed | `MeetsRequirements` and connected from start to end |
+| `5` | Sealed | When the `MapState` changes |
 
 #### Methods
 - **`MeetsRequirements`** checks if the current material and/or [quality measure](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-quality-measures) is among the requirements established in [`TaskInfo`](#taskinfo) according to its `bool`.
@@ -35,8 +36,17 @@ Atomic class of the tasks. Keeps track of its `state`, used material and the cur
 This class acts as a link between individual tasks and the rest of the `Task` type classes in a transparent way, which means that it works silently updating the tasks `state` and sending signals that notify the rest of the classes about the status of said tasks.
 
 #### Events
+- **Publish**
+  - **`TaskUnlocked`**, **`TaskAccepted`**, **`TaskActivated`**, **`TaskCompleted`** and **`TaskSealed`**
 
 #### Methods
+- **`UpdateActiveTasks`:** Puts in and out tasks from the active list (there is no list, but changing the task `state` acts as such).
+- **`UnlockTask`**,  **`AcceptTask`** and **`SealTask`**
+- **`TaskLaneStarted`** and **`TaskLaneCompleted`:** Checks if the [`Graph`](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#-graph) contains a node in one of the cells of the starting compound, or in both the starting and destination compound, respectivelly.
+- **`TaskInProgress`:** For each task with a `state = 3` (active), chooses the fittest cell of the starting and destination compound as starting and destination nodes for the [`Pathfinder`]() A* algorythm. Then, the resulting `path` is used by [`CellScoresCalculator`](https://github.com/babyteam-vg/Ciclovias/wiki/Score#cellscorescalculator) to calculate the safety, charm and flow scores and the task is updated. Lastly, is the `MeetRequirements` method returns `True`, the task is marked as completed.
+- **`CompleteTask`:** It's in charge of giving all the rewards for completing the task and notifying the compounds of the next tasks that they need to start giving their tasks.
+- **`DecompleteTask`:** 
+- **`ChangeTaskState`:** Changes the `state` of a task and triggers the [events](#events).
 
 ### `TaskDiary`
 ### `TaskReceiver`
