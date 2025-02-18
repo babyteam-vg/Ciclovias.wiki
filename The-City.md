@@ -12,6 +12,7 @@
 ### 🏢 Compounds
 |  | Character | Entrance's Traffic | Entrance's Cell Width |
 |--|--|--|--|
+| **Bike Store🚲** |  |  |  |
 | **Bus Station🚏** |  | `🟧Traffic3` | `2` |
 | **Cathedral🕌** | Bishop | `🟨Traffic2` | `1` |
 | **Church⛪** | Bishop | `🟦Traffic1` | `1` |
