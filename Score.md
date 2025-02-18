@@ -3,9 +3,10 @@ Cicloways' score system is strongly built upon the grid nature of the city, wher
 
 ### 🔵 Safety
 Represents how safe a route is for a cyclist to travel. Every cell adds or reduces the safety of a route, which means every lane built counts. In general, reductions are far more significant, so the decision to go through high traffic areas must be very well thought out by the player.
-- Go directly into a `⬛Road` will have a catastrophic effect on the safety of the route.
-- Passing through `🟨Traffic` areas reduces safety, which occurs when crossing streets at designated intersections or entrances to venues.
+- Going directly into a `⬛Road` will have a catastrophic effect on the safety of the route.
+- Passing through `🟧Traffic` areas reduces the safety, which occurs when crossing streets at designated intersections or entrances to venues.
 - `🟥Dangerous` areas also reduce the level of safety as they pose a risk to cyclists.
+- Too much `Darkness` impacts negatively the safety of the route.
 
 ### 🟢 Charm
 Unlike the [safety](#-safety), charm is only affected by a few type of cells, but there aren't many of them between the starting and the destination points, so many tasks will need to be strategically planned to pass through those places that increase the charm.
@@ -15,6 +16,7 @@ Unlike the [safety](#-safety), charm is only affected by a few type of cells, bu
 
 ### 🔴 Flow
 The route flowness is a percentage metric ever changing, not because every cell influences it, but because it is recalculated every step in the bike lane from start to end.
+- 
 - Flow will increase whenever the route is approaching the destination point, and will drop whenever the route deviates from the path that is bringing the cyclist closer to the destination point.
 
 ## 👾 Code
