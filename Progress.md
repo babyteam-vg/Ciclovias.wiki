@@ -28,10 +28,15 @@ Atomic class of the tasks. Keeps track of its `state`, used material and the cur
 | `3` | Active | Started a bike line from the starting compound |
 | `4` | Completed | `MeetsRequirements` and connected from start to end |
 
-- **`MeetsRequirements`** checks if the current material and/or [quality measure](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-quality-measures) is among the requirements established in [TaskInfo](#taskinfo)accac according to its `bool`.
+#### Methods
+- **`MeetsRequirements`** checks if the current material and/or [quality measure](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-quality-measures) is among the requirements established in [`TaskInfo`](#taskinfo) according to its `bool`.
 
 ### `TaskManager`
+This class acts as a link between individual tasks and the rest of the `Task` type classes in a transparent way, which means that it works silently updating the tasks `state` and sending signals that notify the rest of the classes about the status of said tasks.
 
+#### Events
+
+#### Methods
 
 ### `TaskDiary`
 ### `TaskReceiver`
