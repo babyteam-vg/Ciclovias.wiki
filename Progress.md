@@ -11,6 +11,32 @@ They are the large type of missions, each one requested by a [character]() in re
 More like a big set of small tasks that are completed naturally as the game progresses. They are not given by any character, nor ask the player to connect two specific points, but rahter demand to achieve certain long-term objectives that are partially advanced by completing [tasks](#-tasks).
 
 ## 👾 Code
+### `TaskInfo`
+The `ScriptableObject` that contains all the information of the task:
+- The **ID** is composed by two integers: `map`, for the [`MapState`]() in which the task is unlocked and completed, and a `number`.
+- The **Basic** contains the most basic information of the task: its `title`, the `character` that gives it and its `dialogs` plus some `context` for the `TaskReceiver` menu.
+- In the **Requirements** there are all the minimum (or maximum) scores necessary to complete the task and its `bool` to check its relevance.
+- Lastly, **Rewards** contains all the unlockable rewards, such as the `materialReward`, the ID of all the `unlockedTasks` and `rewardDialogs` from the character.
+
+### `Task`
+Atomic class of the tasks. Keeps track of its `state`, used material and the current score for each [quality measure](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-quality-measures) calculated by [Pathfinder](). It also connects a `TaskInfo` with two [`Compound`]() (start and destination).
+| **`state`** | **Meaning** | **Commentary** |
+|-----|-----|-----|
+| `0` | Locked |  |
+| `1` | Unlocked | Unlocked as reward for completing another task |
+| `2` | Available | Accepted in the `TaskReceiver` menu |
+| `3` | Active | Started a bike line from the starting compound |
+| `4` | Completed | `MeetsRequirements` and connected from start to end |
+
+- **`MeetsRequirements`** checks if the current material and/or [quality measure](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-quality-measures) is among the requirements established in [TaskInfo](#taskinfo)accac according to its `bool`.
+
+### `TaskManager`
+
+
+### `TaskDiary`
+### `TaskReceiver`
+### `CurrentTask`
+### `TaskWaypoint`
 
 # 🎖️ Rewards
 ### 🪨 Construction Material
