@@ -9,11 +9,11 @@
 | `Road` | ✔️ | ➖➖➖➖➖ |  |  | `⬛000000` | `1.0` |  |
 | `Traffic3` | ✔️ | ➖➖➖ |  |  | `🟧ffa500` | `1.0` | Unmarked high-risk crossings |
 | `Traffic2` | ✔️ | ➖ |  |  | `🟨ffff00` | `1.0` | Unmarked minor risk crossings |
-| `Traffic1` | ✔️ | ➕ |  | ➖ | `🟦00ffff` | `1.0` | Signposted crossings |
+| `Traffic1` | ✔️ | ➕ |  | ➖* | `🟦00ffff` | `1.0` | Signposted crossings |
 | `Dangerous` | ✔️ | ➖➖➖ |  |  | `🟥ff0000` | `1.0` |  |
 | `Green` | ✔️ | ➕ | ➕ |  | `🟩00ff00` | `1.0` |  |
 | `Repulsive` | ✔️ | ➕ | ➖➖ |  | `🟪800080` | `1.0` |  |
-| `Attraction` | ✔️ | ➕ | ➕➕➕ | ➖ | `🟦0000ff` | `1.0` |  |
+| `Attraction` | ✔️ | ➕ | ➕➕➕ | ➖* | `🟦0000ff` | `1.0` |  |
 | `Darkness` | ✔️ | ➖ |  |  |  | `0.5` |  |
 
 *See the [flow scoring system](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-flow) for a better understanding.
