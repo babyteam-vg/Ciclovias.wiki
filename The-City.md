@@ -10,25 +10,25 @@
 | **Two Way Street** | ✔️ | `2` |
 
 ### 🏢 Compounds
-|  | **Character** | **Border** | **Entrance** | **Width** |
-|--|--|--|--|--|
-| **Amusement Park🎢** |  | `🟦Attraction` | `🟧Traffic` | `2` |
+|  | **Character** | **Border** | **Entrance** |
+|--|--|--|--|
+| **Amusement Park🎢** |  | `🟦Attraction` | `🟧Traffic` `2` |
 | **Bike Store🚲** |  |  |  |  |
-| **Bus Station🚏** |  |  | `🟧Traffic` | `2` |
-| **Church⛪** | Bishop |  | `🟧Traffic` | `1` |
-| **Golf Course⛳** |  | `🟩Green` | `🟧Traffic` | `2` |
-| **Hospital🏥** | Hospital Director |  | `🟧Traffic` | `4` |
-| **Mall🏬** |  |  | `🟧Traffic` | `2` |
-| **Municipality🏛️** | Mayor |  |  |  |
-| **Obelisk♟️** |  | `🟦Attraction` |  |  |
-| **Park🌳** |  | `🟩Green` |  |  |
-| **Parking Lot🚘** |  |  | `🟧Traffic` | `2` |
+| **Bus Station🚏** |  |  | `🟧Traffic` `2` |
+| **Church⛪** | Bishop |  | `🟧Traffic` `1` |
+| **Golf Course⛳** |  | `🟩Green` | `🟧Traffic` `2` |
+| **Hospital🏥** | Hospital Director |  | `🟧Traffic` `4` |
+| **Mall🏬** |  |  | `🟧Traffic` `2` |
+| **Municipality🏛️** | Mayor |  |  |
+| **Obelisk♟️** |  | `🟦Attraction` |  |
+| **Park🌳** |  | `🟩Green` |  |
+| **Parking Lot🚘** |  |  | `🟧Traffic` `2` |
 | **Pizzeria🍕** | Mama Gio |  |  |  |
-| **Post Office🏤** | Postmaster |  | `🟧Traffic` | `1` |
-| **River🌊** |  | `🟩Green` |  |  |
-| **Square🛝** |  | `🟩Green` |  |  |
-| **Stadium🏟️** | Football's Club President |  | `🟧Traffic` | `4` |
-| **University🏫** | Rector |  | `🟧Traffic` | `2` |
+| **Post Office🏤** | Postmaster |  | `🟧Traffic` `1` |
+| **River🌊** |  | `🟩Green` |  |
+| **Square🛝** |  | `🟩Green` |  |
+| **Stadium🏟️** | Football's Club President |  | `🟧Traffic` `4` |
+| **University🏫** | Rector |  | `🟧Traffic` `2` |
 
 # 👤 Characters
 |  | Compound(s) | Task(s) | Art |
