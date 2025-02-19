@@ -38,20 +38,38 @@ This class acts as a link between individual tasks and the rest of the `Task` ty
 #### Events
 - **Publish**
   - **`TaskUnlocked`**, **`TaskAccepted`**, **`TaskActivated`**, **`TaskCompleted`** and **`TaskSealed`**
+- **Suscriptions**
+  - **`MapStateAdvanced`** from `GameManager`
 
 #### Methods
 - **`UpdateActiveTasks`:** Puts in and out tasks from the active list (there is no list, but changing the task `state` acts as such).
-- **`UnlockTask`**,  **`AcceptTask`** and **`SealTask`**
+- **`AcceptTask`:** Public method so that the player can accept the task via UI.
 - **`TaskLaneStarted`** and **`TaskLaneCompleted`:** Checks if the [`Graph`](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#-graph) contains a node in one of the cells of the starting compound, or in both the starting and destination compound, respectivelly.
 - **`TaskInProgress`:** For each task with a `state = 3` (active), chooses the fittest cell of the starting and destination compound as starting and destination nodes for the [`Pathfinder`]() A* algorythm. Then, the resulting `path` is used by [`CellScoresCalculator`](https://github.com/babyteam-vg/Ciclovias/wiki/Score#cellscorescalculator) to calculate the safety, charm and flow scores and the task is updated. Lastly, is the `MeetRequirements` method returns `True`, the task is marked as completed.
-- **`CompleteTask`:** It's in charge of giving all the rewards for completing the task and notifying the compounds of the next tasks that they need to start giving their tasks.
-- **`DecompleteTask`:** 
+- **`CompleteTask`:** It's in charge of giving all the rewards for completing the task and notifying the compounds to search for their next giving tasks.
+- **`DecompleteTask`** 
 - **`ChangeTaskState`:** Changes the `state` of a task and triggers the [events](#events).
 
 ### `TaskDiary`
+Singleton that contains the only task list in the entire game, use the inspector to add a create new tasks. Every task is in it and every task-related method needs to access if finding a tasks is needed, but only [`TaskManager`](#taskmanager) can update them, with the exception of accepting tasks. On a more interactive level, it also handles the instantiation of all the tasks in the task journal that the player sees in-game using the `availableTaskPrefab`.
+
+#### Events
+- **Suscriptions**
+  - **`OnLaneBuilt`** and **`OnLaneDestroyed`** from `LaneConstructor` and `LaneDestructor`, respectivelly.
+
+#### Methods
+
+
 ### `TaskReceiver`
+
 ### `CurrentTask`
+Manages the `PinnedTask`, on which many methods of other classes depend, especially UI related.
+
+#### Methods
+
+
 ### `TaskWaypoint`
+
 
 # 🎖️ Rewards
 ### 🪨 Construction Material
