@@ -18,6 +18,8 @@ The `ScriptableObject` that contains all the information of the task:
 - In the **Requirements** there are all the minimum (or maximum) scores necessary to complete the task and its `bool` to check its relevance.
 - Lastly, **Rewards** contains all the unlockable rewards, such as the `materialReward`, the ID of all the `unlockedTasks` and `rewardDialogs` from the character.
 
+***
+
 ### `Task`
 Atomic class of the tasks. Keeps track of its `state`, used material and the current score for each [quality measure](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-quality-measures) calculated by [Pathfinder](). It also connects a `TaskInfo` with two [`Compound`]() (start and destination).
 | **`state`** | **Meaning** | **Commentary** |
@@ -31,6 +33,8 @@ Atomic class of the tasks. Keeps track of its `state`, used material and the cur
 
 #### Methods
 - **`MeetsRequirements`** checks if the current material and/or [quality measure](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-quality-measures) is among the requirements established in [`TaskInfo`](#taskinfo) according to its `bool`.
+
+***
 
 ### `TaskManager`
 This class acts as a link between individual tasks and the rest of the `Task` type classes in a transparent way, which means that it works silently updating the tasks `state` and sending signals that notify the rest of the classes about the status of said tasks.
@@ -50,27 +54,58 @@ This class acts as a link between individual tasks and the rest of the `Task` ty
 - **`DecompleteTask`** 
 - **`ChangeTaskState`:** Changes the `state` of a task and triggers the [events](#events).
 
+***
+
 ### `TaskDiary`
 Singleton that contains the only task list in the entire game, **use the inspector to create new tasks**. Every task is in the list and every task-related method needs to access it if finding a tasks is needed, but only [`TaskManager`](#taskmanager) can update them, with the exception of accepting tasks.
 
-#### Events
-- **Suscriptions**
-  - **`OnLaneBuilt`** and **`OnLaneDestroyed`** from `LaneConstructor` and `LaneDestructor`, respectivelly.
+#### Variables
 
-#### Methods
-- **`ShowAvailableTasks`:** Handles the instantiation of all the tasks in the task journal that the player sees in-game using the `availableTaskPrefab`.
-- **`HandleLaneUpdated`:** Whenever a lane is updated (built or detroyed [events](#events))
+
+<details>
+  <summary>Variables🔡</summary>
+  
+  - **Dependencies**
+  - **UI References**
+    - **`contentTransform`:** Just the `content` from the `ScrollView`.
+    - **`acceptedTaskPrefab`**
+  
+</details>
+
+<details>
+  <summary>Events🎟️</summary>
+  
+  - **Suscriptions**
+    - **`OnLaneBuilt`** and **`OnLaneDestroyed`** from `LaneConstructor` and `LaneDestructor`, respectivelly.
+  
+</details>
+
+<details>
+  <summary>Methods🫳</summary>
+  
+  - **`ShowAvailableTasks`:** Handles the instantiation of all the tasks in the task journal that the player sees in-game using the `availableTaskPrefab`.
+  - **`HandleLaneUpdated`:** Whenever a lane is updated (built or detroyed [events](#events-1))
+  
+</details>
+
+***
 
 ### `TaskReceiver`
+
+***
 
 ### `CurrentTask`
 Manages the `PinnedTask`, a crucial [`Task`](#task) type variable that many methods of many classes depend to know what to display in the UI.
 
-#### Methods
-- **`ThereIsPinned`** 
-- **`PinTask`** and **`UnpinTask`:** Updates or hides the `PinnedTask` and the [`TaskWaypoint`](#taskwaypoint), respectivelly.
-- **`UpdateScoreUI`:** Updates the [safety](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-safety), [charm](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-charm) and [flow](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-flow) fill values in the UI.
-- **`UpdateTaskUI`:** Updates the UI references that only change when a new task is pinned, unlike others that are constantly updated by the player actions.
+<details>
+  <summary>Methods🫳</summary>
+  
+  - **`ThereIsPinned`** 
+  - **`PinTask`** and **`UnpinTask`:** Updates or hides the `PinnedTask` and the [`TaskWaypoint`](#taskwaypoint), respectivelly.
+  - **`UpdateScoreUI`:** Updates the [safety](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-safety), [charm](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-charm) and [flow](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-flow) fill values in the UI.
+  - **`UpdateTaskUI`:** Updates the UI references that only change when a new task is pinned, unlike others that are constantly updated by the player actions.
+  
+</details>
 
 ### `TaskWaypoint`
 
