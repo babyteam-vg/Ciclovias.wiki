@@ -51,14 +51,15 @@ This class acts as a link between individual tasks and the rest of the `Task` ty
 - **`ChangeTaskState`:** Changes the `state` of a task and triggers the [events](#events).
 
 ### `TaskDiary`
-Singleton that contains the only task list in the entire game, use the inspector to add a create new tasks. Every task is in it and every task-related method needs to access if finding a tasks is needed, but only [`TaskManager`](#taskmanager) can update them, with the exception of accepting tasks. On a more interactive level, it also handles the instantiation of all the tasks in the task journal that the player sees in-game using the `availableTaskPrefab`.
+Singleton that contains the only task list in the entire game, **use the inspector to create new tasks**. Every task is in the list and every task-related method needs to access it if finding a tasks is needed, but only [`TaskManager`](#taskmanager) can update them, with the exception of accepting tasks.
 
 #### Events
 - **Suscriptions**
   - **`OnLaneBuilt`** and **`OnLaneDestroyed`** from `LaneConstructor` and `LaneDestructor`, respectivelly.
 
 #### Methods
-
+- **`ShowAvailableTasks`:** Handles the instantiation of all the tasks in the task journal that the player sees in-game using the `availableTaskPrefab`.
+- **`HandleLaneUpdated`:** Whenever a lane is updated (built or detroyed [events](#events))
 
 ### `TaskReceiver`
 
