@@ -63,10 +63,13 @@ Singleton that contains the only task list in the entire game, use the inspector
 ### `TaskReceiver`
 
 ### `CurrentTask`
-Manages the `PinnedTask`, on which many methods of other classes depend, especially UI related.
+Manages the `PinnedTask`, a crucial [`Task`](#task) type variable that many methods of many classes depend to know what to display in the UI.
 
 #### Methods
-
+- **`ThereIsPinned`** 
+- **`PinTask`** and **`UnpinTask`:** Updates or hides the `PinnedTask` and the [`TaskWaypoint`](#taskwaypoint), respectivelly.
+- **`UpdateScoreUI`:** Updates the [safety](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-safety), [charm](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-charm) and [flow](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-flow) fill values in the UI.
+- **`UpdateTaskUI`:** Updates the UI references that only change when a new task is pinned, unlike others that are constantly updated by the player actions.
 
 ### `TaskWaypoint`
 
