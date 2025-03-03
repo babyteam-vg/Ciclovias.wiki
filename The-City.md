@@ -16,7 +16,6 @@
 | **Bike Store🚲** |  |  |  |  |
 | **Bus Station🚏** |  |  | `🟧Traffic` `2` |
 | **Church⛪** | Bishop |  | `🟧Traffic` `1` |
-| **Golf Course⛳** |  | `🟩Green` | `🟧Traffic` `2` |
 | **Hospital🏥** | Hospital Director |  | `🟧Traffic` `4` |
 | **Mall🏬** |  |  | `🟧Traffic` `2` |
 | **Municipality🏛️** | Mayor |  |  |
