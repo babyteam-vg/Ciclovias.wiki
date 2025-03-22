@@ -32,8 +32,8 @@
 # 👤 Characters
 |  | Compound(s) | Task(s) | Art |
 |--|--|--|--|
-| **Bishop** | Church⛪ | <img src="https://github.com/user-attachments/assets/ed3e04e9-b3c5-4642-b820-868a6c8b49a2" width="128"> |
-| **Culture Minister** |  | <img src="https://github.com/user-attachments/assets/cb1e7620-0aef-4266-b93d-c19bc6187ada" width="128"> |
+| **Bishop** | Church⛪ |  | <img src="https://github.com/user-attachments/assets/ed3e04e9-b3c5-4642-b820-868a6c8b49a2" width="128"> |
+| **Culture Minister** |  |  | <img src="https://github.com/user-attachments/assets/cb1e7620-0aef-4266-b93d-c19bc6187ada" width="128"> |
 | **Football's Club President** | Stadium🏟️ |  |
 | **Hospital Director** | Hospital🏥 |  | <img src="https://github.com/user-attachments/assets/e9b4c136-ab55-4e8d-9540-76b2ea1941d4" width="128"> |
 | **Mama Gio** | Pizzerias🍕 |  | <img src="https://github.com/user-attachments/assets/9b257be2-e249-475e-a631-de33f9b0d661" width="128"> |
