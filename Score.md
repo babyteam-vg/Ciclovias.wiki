@@ -53,9 +53,9 @@ Singleton that manages the consumption and addition of construction material, pl
 <details>
   <summary>Variables🔡</summary>
   
+  - **`MaterialAmount`** stores the construction material amount in the current savefile.
   - **Dependencies**
     - **`InputManager`** to subscribe to events.
-  - **`MaterialAmount`** stores the construction material amount in the current savefile.
   
 </details>
 
