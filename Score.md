@@ -42,11 +42,10 @@ Building bike lanes require construction material. Destroying (unsealed) bike la
 Manages the consumption and addition of construction material, plus the related UI and material amount shown on screen.
 
 <details>
-  <summary>Events/summary>
+  <summary>Events</summary>
   
   - **Publish**
     - **`NotEnoughMaterial`**: To notify the [`TipManager`]()
-
   - **Suscriptions**
     - **`OnRightClickDown`** and **`OnRightClickUp`** from [`InputManager`]()
   
