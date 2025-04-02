@@ -45,7 +45,7 @@ Manages the consumption and addition of construction material, plus the related 
   <summary>Events</summary>
   
   - **Publish**
-    - **`NotEnoughMaterial`**: To notify the [`TipManager`]()
+    - **`NotEnoughMaterial`:** To notify the [`TipManager`]()
   - **Suscriptions**
     - **`OnRightClickDown`** and **`OnRightClickUp`** from [`InputManager`]()
   
@@ -56,7 +56,7 @@ Manages the consumption and addition of construction material, plus the related 
   
   - **`AddMaterial`** and **`ConsumeMaterial`**
   - **`LoadMaterial`**
-  - **`ChangeToBuild`** and **`ChangeToDestroy`**: Switch the UI sprite when the player presses the destroy button (right-click).
+  - **`ChangeToBuild`** and **`ChangeToDestroy`:** Switch the UI sprite when the player presses the destroy button (right-click).
   
 </details>
 
