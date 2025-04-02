@@ -18,27 +18,27 @@
 </details>
 
 ### 🏢 Compounds
-|  | **Character** | **Border** | **Entrance** |
-|--|--|--|--|
-| **Bike Store🚲** |  |  |  |
-| **Building🏢** |  |  |  |
-| **Building U/C🏗️** |  | `🟥Danger` |  |
-| **Bus Station🚏** |  |  | `🟧Traffic` |
-| **Church⛪** | Bishop |  |  |
-| **Hospital🏥** | Hospital Director |  | `🟧Traffic` |
-| **Library📚** | Culture Minister |  |  |
-| **Mall🏬** |  |  | `🟧Traffic` |
-| **Market🏪** |  |  |  |
-| **Motorbike Store🏍️** |  |  |  |
-| **Municipality🏦** | Mayor |  |  |
-| **Museum🏛️** | Culture Minister |  |  |
-| **Park🌳** |  | `🟩Green` |  |
-| **Pizzeria🍕** | Mama Gio |  |  |
-| **Post Office🏤** | Postmaster |  |  |
-| **River🌊** |  | `🟩Green` |  |
-| **Statue🗽** |  | `🟦Attraction` |  |
-| **Theater🎭** | Culture Minister |  |  |
-| **University🏫** | Rector |  | `🟧Traffic` |
+|  | **Character** | **Border** | **Entrance** | **Art** |
+|--|--|--|--|--|
+| **Bike Store🚲** |  |  |  |  |
+| **Building🏢** |  |  |  |  |
+| **Building U/C🏗️** |  | `🟥Danger` |  |  |
+| **Bus Station🚏** |  |  | `🟧Traffic` |  |
+| **Church⛪** | Bishop |  |  |  |
+| **Hospital🏥** | Hospital Director |  | `🟧Traffic` |  |
+| **Library📚** | Culture Minister |  |  |  |
+| **Mall🏬** |  |  | `🟧Traffic` |  |
+| **Market🏪** |  |  |  |  |
+| **Motorbike Store🏍️** |  |  |  |  |
+| **Municipality🏦** | Mayor |  |  |  |
+| **Museum🏛️** | Culture Minister |  |  |  |
+| **Park🌳** |  | `🟩Green` |  |  |
+| **Pizzeria🍕** | Mama Gio |  |  |  |
+| **Post Office🏤** | Postmaster |  |  |  |
+| **River🌊** |  | `🟩Green` |  |  |
+| **Statue🗽** |  | `🟦Attraction` |  |  |
+| **Theater🎭** | Culture Minister |  |  |  |
+| **University🏫** | Rector |  | `🟧Traffic` |  |
 
 <details>
   <summary>Cut Content✂️</summary>
@@ -54,7 +54,7 @@
 </details>
 
 # 👤 Characters
-|  | Compound(s) | Art |
+|  | **Compound(s)** | **Art** |
 |--|--|--|
 | **Bishop** | Church⛪ |  |
 | **Culture Minister** | Library📚, Museum🏛️, Theater🎭 | <img src="https://github.com/user-attachments/assets/07318a13-2e7d-4dad-95f6-0889586aea51" width="128"> |
