@@ -22,9 +22,9 @@
 |--|--|--|--|--|
 | **Bike Store🚲** |  |  |  |  |
 | **Building🏢** |  |  |  |  |
-| **Building U/C🏗️** |  | `🟥Danger` |  |  |
 | **Bus Station🚏** |  |  | `🟧Traffic` |  |
 | **Church⛪** | Bishop |  |  |  |
+| **Construction🏗️** |  | `🟥Danger` |  |  |
 | **Hospital🏥** | Hospital Director |  | `🟧Traffic` |  |
 | **Library📚** | Culture Minister |  |  |  |
 | **Mall🏬** |  |  | `🟧Traffic` |  |
