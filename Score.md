@@ -26,7 +26,7 @@ The route flowness is a metric ever changing, not because every cell influences 
 It is responsible for calculating the [safety](#-safety), [charm](#-charm) and [flow](#-flow) values of a single cell or full length path according to the [content of the cell](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content).
 
 <details>
-  <summary>Methods</summary>
+  <summary>Methods🫳</summary>
   
   - **`CalculateSafety`** and **`CalculatePathSafety`**
   - **`CalculateCharm`** and **`CalculatePathCharm`**
@@ -42,7 +42,7 @@ Building bike lanes require construction material. Destroying (unsealed) bike la
 Manages the consumption and addition of construction material, plus the related UI and material amount shown on screen.
 
 <details>
-  <summary>Events</summary>
+  <summary>Events☎️</summary>
   
   - **Publish**
     - **`NotEnoughMaterial`:** To notify the [`TipManager`]()
@@ -52,7 +52,7 @@ Manages the consumption and addition of construction material, plus the related 
 </details>
 
 <details>
-  <summary>Methods</summary>
+  <summary>Methods🫳</summary>
   
   - **`AddMaterial`** and **`ConsumeMaterial`**
   - **`LoadMaterial`**
