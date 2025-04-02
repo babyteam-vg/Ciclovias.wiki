@@ -20,7 +20,9 @@
 ### 🏢 Compounds
 |  | **Character** | **Border** | **Entrance** |
 |--|--|--|--|
-| **Bike Store🚲** |  |  |  |  |
+| **Bike Store🚲** |  |  |  |
+| **Building🏢** |  |  |  |
+| **Building U/C🏗️** |  | `🟥Danger` |  |
 | **Bus Station🚏** |  |  | `🟧Traffic` |
 | **Church⛪** | Bishop |  |  |
 | **Hospital🏥** | Hospital Director |  | `🟧Traffic` |
@@ -31,7 +33,7 @@
 | **Municipality🏦** | Mayor |  |  |
 | **Museum🏛️** | Culture Minister |  |  |
 | **Park🌳** |  | `🟩Green` |  |
-| **Pizzeria🍕** | Mama Gio |  |  |  |
+| **Pizzeria🍕** | Mama Gio |  |  |
 | **Post Office🏤** | Postmaster |  |  |
 | **River🌊** |  | `🟩Green` |  |
 | **Statue🗽** |  | `🟦Attraction` |  |
@@ -44,6 +46,7 @@
   |  | **Character** | **Border** | **Entrance** |
   |--|--|--|--|
   | **Amusement Park🎢** |  | `🟦Attraction` | `🟧Traffic` |
+  | **Dump🚛** |  | `🟪Repulsive` | `🟧Traffic` |
   | **Parking Lot🚘** |  |  | `🟧Traffic` |
   | **Square🛝** |  | `🟩Green` |  |
   | **Stadium🏟️** | Football's Club President |  |  |
