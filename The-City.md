@@ -70,7 +70,7 @@
   <summary>Cut Content✂️</summary>
   
   |  | Compound(s) | Art |
-  |--|--|--|--|
+  |--|--|--|
   | **Football's Club President** | Stadium🏟️ |  |
   
 </details>
