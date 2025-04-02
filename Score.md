@@ -26,6 +26,15 @@ The route flowness is a metric ever changing, not because every cell influences 
 It is responsible for calculating the [safety](#-safety), [charm](#-charm) and [flow](#-flow) values of a single cell or full length path according to the [content of the cell](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content).
 
 <details>
+  <summary>Variables🔡</summary>
+  
+  - **Dependencies**
+    - **`Grid`** is used to get the content of a cell and calculate its score.
+    - **`Graph`** is used to get the neighbors of a node in `CalculatePathFlow`.
+  
+</details>
+
+<details>
   <summary>Methods🫳</summary>
   
   - **`CalculateSafety`** and **`CalculatePathSafety`**
@@ -42,21 +51,29 @@ Building bike lanes require construction material. Destroying (unsealed) bike la
 Manages the consumption and addition of construction material, plus the related UI and material amount shown on screen.
 
 <details>
+  <summary>Variables🔡</summary>
+  
+  - **Dependencies**
+    - **`InputManager`** to subscribe to events.
+  
+</details>
+
+<details>
   <summary>Events☎️</summary>
   
   - **Publish**
-    - **`NotEnoughMaterial`:** To notify the [`TipManager`]()
+    - **`NotEnoughMaterial`** notifies the [`TipManager`]().
   - **Suscriptions**
-    - **`OnRightClickDown`** and **`OnRightClickUp`** from [`InputManager`]()
+    - **`OnRightClickDown`** and **`OnRightClickUp`**.
   
 </details>
 
 <details>
   <summary>Methods🫳</summary>
   
-  - **`AddMaterial`** and **`ConsumeMaterial`**
-  - **`LoadMaterial`**
-  - **`ChangeToBuild`** and **`ChangeToDestroy`:** Switch the UI sprite when the player presses the destroy button (right-click).
+  - **`AddMaterial`** and **`ConsumeMaterial`**.
+  - **`LoadMaterial`**.
+  - **`ChangeToBuild`** and **`ChangeToDestroy`** switch the UI sprite when the player presses the destroy button (right-click).
   
 </details>
 
