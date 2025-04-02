@@ -49,7 +49,7 @@
   | **Dump🚛** |  | `🟪Repulsive` | `🟧Traffic` |
   | **Parking Lot🚘** |  |  | `🟧Traffic` |
   | **Square🛝** |  | `🟩Green` |  |
-  | **Stadium🏟️** | Football's Club President |  |  |
+  | **Stadium🏟️** | Football's Club President |  | `🟧Traffic` |
   
 </details>
 
