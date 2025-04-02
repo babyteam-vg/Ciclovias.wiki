@@ -20,14 +20,12 @@ A `ScriptableObject` that contains all the information of a task:
 
 ### `Task`
 Atomic class of the tasks. Keeps track of its `state`, used material and the current score for each [quality measure](https://github.com/babyteam-vg/Ciclovias/wiki/Score#-quality-measures) calculated by [Pathfinder](). It also connects a `TaskInfo` with two [`Compound`]() (start and destination).
-| **`state`** | **Meaning** | **Commentary** |
-|-----|-----|-----|
-| `0` | Locked |  |
-| `1` | Unlocked | Unlocked as reward for completing another task |
-| `2` | Accepted | Accepted in the `TaskReceiver` menu |
-| `3` | Active | Started a bike line from the starting compound |
-| `4` | Completed | `MeetsRequirements` and connected from start to end |
-| `5` | Sealed | When the `MapState` changes |
+- **`Locked`:** Not being given by any [compound](https://github.com/babyteam-vg/Ciclovias/wiki/The-City#-compounds) yet.
+- **`Unlocked`:** Unlocked as reward for completing another task.
+- **`Accepted`:** Accepted in the `TaskReceiver` menu.
+- **`Active`:** Started a bike line from the starting compound.
+- **`Completed`:** `MeetsRequirements` and connected from start to end.
+- **`Sealed`:** The task was confirmed and therefore the bike lane is now indestructible.
 
 <details>
   <summary>Methods🫳</summary>
