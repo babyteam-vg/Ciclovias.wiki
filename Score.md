@@ -48,13 +48,14 @@ Building bike lanes require construction material. Destroying (unsealed) bike la
 
 ## 👾 Code
 ### `MaterialManager`
-Manages the consumption and addition of construction material, plus the related UI and material amount shown on screen.
+Singleton that manages the consumption and addition of construction material, plus the related UI and material amount shown on screen.
 
 <details>
   <summary>Variables🔡</summary>
   
   - **Dependencies**
     - **`InputManager`** to subscribe to events.
+  - **`MaterialAmount`** stores the construction material amount in the current savefile.
   
 </details>
 
