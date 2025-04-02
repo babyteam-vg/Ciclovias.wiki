@@ -25,10 +25,14 @@ The route flowness is a metric ever changing, not because every cell influences 
 ### `CellScoresCalculator`
 It is responsible for calculating the [safety](#-safety), [charm](#-charm) and [flow](#-flow) values of a single cell or full length path according to the [content of the cell](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content).
 
-#### Methods
-- **`CalculateSafety`** and **`CalculatePathSafety`**
-- **`CalculateCharm`** and **`CalculatePathCharm`**
-- **`CalculateFlow`** and **`CalculatePathFlow`**
+<details>
+  <summary>Methods</summary>
+  
+  - **`CalculateSafety`** and **`CalculatePathSafety`**
+  - **`CalculateCharm`** and **`CalculatePathCharm`**
+  - **`CalculateFlow`** and **`CalculatePathFlow`**
+  
+</details>
 
 # 👷 Construction Material
 Building bike lanes require construction material. Destroying (unsealed) bike lanes recovers construction material. This creates a small economy system that adds a small resources management layer to the game and allows the creation of new requirements for the tasks: a **minimum** and **maximum construction material used**.
@@ -37,17 +41,25 @@ Building bike lanes require construction material. Destroying (unsealed) bike la
 ### `MaterialManager`
 Manages the consumption and addition of construction material, plus the related UI and material amount shown on screen.
 
-#### Events
-- **Publish**
-  - **`NotEnoughMaterial`**: To notify the [`TipManager`]()
+<details>
+  <summary>Events/summary>
+  
+  - **Publish**
+    - **`NotEnoughMaterial`**: To notify the [`TipManager`]()
 
-- **Suscriptions**
-  - **`OnRightClickDown`** and **`OnRightClickUp`** from [`InputManager`]()
+  - **Suscriptions**
+    - **`OnRightClickDown`** and **`OnRightClickUp`** from [`InputManager`]()
+  
+</details>
 
-#### Methods
-- **`AddMaterial`** and **`ConsumeMaterial`**
-- **`LoadMaterial`**
-- **`ChangeToBuild`** and **`ChangeToDestroy`**: Switch the UI sprite when the player presses the destroy button (right-click).
+<details>
+  <summary>Methods</summary>
+  
+  - **`AddMaterial`** and **`ConsumeMaterial`**
+  - **`LoadMaterial`**
+  - **`ChangeToBuild`** and **`ChangeToDestroy`**: Switch the UI sprite when the player presses the destroy button (right-click).
+  
+</details>
 
 # 💯 Scoring System
 According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
