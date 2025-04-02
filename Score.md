@@ -1,10 +1,11 @@
 # 📊 Quality Measures
-Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the quality measures ​​of the route that the player is tracing to get to the destination point according to the [cell content](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content). Each [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) has its own [safety](#-safety), [charm](#-charm) and [flow](#-flow) requirements that the player must meet when designing the bike lane route in order to complete it.
+Cicloways' score system is strongly built upon the grid nature of the city, where each cell influences the quality measures percentage ​​of the route that the player is tracing to get to the destination point according to the [cell content](https://github.com/babyteam-vg/Ciclovias/wiki/Systems#content). Each [task](https://github.com/babyteam-vg/Ciclovias/wiki/Progress#-tasks) has its own [safety](#-safety), [charm](#-charm) and [flow](#-flow) requirements that the player must meet when designing the bike lane route in order to complete it.
 
 ### 🔵 Safety
 Represents how safe a route is for a cyclist to travel. Every cell adds or reduces the safety of a route, which means every lane built counts. In general, reductions are far more significant, so the decision to go through high traffic areas must be very well thought out by the player.
 - Going directly into a `⬛Road` will have a catastrophic effect on the safety of the route.
 - Passing through `🟧Traffic` areas reduces the safety, which occurs when crossing streets at designated intersections or entrances to venues.
+- `🟨Zebra` crossings are a good are a good midpoint that allows to cross streets without reducing safety too much.
 - `🟥Dangerous` areas also reduce the level of safety as they pose a risk to cyclists.
 - Too much `Darkness` impacts negatively the safety of the route.
 
@@ -15,9 +16,9 @@ Unlike the [safety](#-safety), charm is only affected by a few type of cells, bu
 - An `🟦Attraction` will greatly enhance the charm of any route, but they are also less frequent.
 
 ### 🔴 Flow
-The route flowness is a percentage metric ever changing, not because every cell influences it, but because it is recalculated every step in the bike lane from start to end.
-- `🟦Crossing` points are the main source of reduced flow, commonly placed before some intersections.
-- Flow will increase whenever the route is approaching the destination point, and will drop whenever the route deviates from the path that is bringing the cyclist closer to the destination point.
+The route flowness is a metric ever changing, not because every cell influences it, but because it is the form that the cycle lane takes that has a direct impact.
+- `🟦Crossing` points are the main source of reduced flow, as they're guarded by traffic lights that force the cyclists to stop.
+- Sudden changes in direction will reduce the fluidity of a cycle lane, as will the presence of uneven curves.
 - A crowded `🟦Attraction` can disrupt the flow of a route.
 
 ## 👾 Code
@@ -27,9 +28,26 @@ It is responsible for calculating the [safety](#-safety), [charm](#-charm) and [
 #### Methods
 - **`CalculateSafety`** and **`CalculatePathSafety`**
 - **`CalculateCharm`** and **`CalculatePathCharm`**
-- **`CalculateFlow`** and **`CalculatePathFlow`***
+- **`CalculateFlow`** and **`CalculatePathFlow`**
 
-*Returns a percentage value, rather than an absolute amount.
+# 👷 Construction Material
+Building bike lanes require construction material. Destroying (unsealed) bike lanes recovers construction material. This creates a small economy system that adds a small resources management layer to the game and allows the creation of new requirements for the tasks: a **minimum** and **maximum construction material used**.
+
+## 👾 Code
+### `MaterialManager`
+Manages the consumption and addition of construction material, plus the related UI and material amount shown on screen.
+
+#### Events
+- **Publish**
+  - **`NotEnoughMaterial`**: To notify the [`TipManager`]()
+
+- **Suscriptions**
+  - **`OnRightClickDown`** and **`OnRightClickUp`** from [`InputManager`]()
+
+#### Methods
+- **`AddMaterial`** and **`ConsumeMaterial`**
+- **`LoadMaterial`**
+- **`ChangeToBuild`** and **`ChangeToDestroy`**: Switch the UI sprite when the player presses the destroy button (right-click).
 
 # 💯 Scoring System
 According to the study [Design Aspects of Scoring Systems in Game](https://www.scirp.org/journal/paperinformation?paperid=73535#f5), there are 3 main ways to express a score system in videogames:
